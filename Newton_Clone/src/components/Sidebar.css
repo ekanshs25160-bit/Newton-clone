@@ -1,0 +1,116 @@
+.sidebar {
+  width: 220px;
+  height: 100%;
+  background-color: #ffffff;
+  flex-shrink: 0;
+  border-right: 1px solid #EFEFEF;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding-bottom: 2rem;
+  scrollbar-width: none; 
+}
+
+.sidebar::-webkit-scrollbar {
+  display: none;
+}
+
+.sidebar-header {
+  padding: 1.25rem 1.75rem;
+}
+
+.sidebar-title {
+  color: #1E1E1E;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+  margin-bottom: 6px;
+}
+
+.sidebar-badge {
+  background-color: #E2F5EA;
+  color: #0E7946;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.sidebar-section-title {
+  font-size: 10px;
+  font-weight: 700;
+  color: #4A5568;
+  letter-spacing: 0.5px;
+  margin: 0 0 16px 4px;
+}
+
+.sidebar-list-home {
+  background-color: #EEF5FF;
+  color: #1E60FC;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 15.5px;
+  margin: 0 20px;
+  display: flex;
+  align-items: center;
+}
+
+.sidebar-list-home p {
+  margin: 0;
+}
+
+.sidebar-subjects {
+  padding: 24px 20px;
+}
+
+.sidebar-subjects-list {
+  border: 1px solid #F0F0F0;
+  /* border-radius: 16px; */
+  border-radius: var(--spacing-8px, 8px);
+  /* padding: 12px 0; */
+  display: flex;
+  flex-direction: column;
+  font-size: 15px;
+  font-weight: 500;
+  color: #1E1E1E;
+  list-style: none;
+  margin: 0;
+  margin-bottom: 24px;
+  /* gap: 12px; */
+  padding: var(--spacing-8px, 8px) var(--spacing-12px, 12px);
+}
+
+.sidebar-subjects-list li {
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  line-height: 1.5;
+}
+
+.sidebar-subjects-list li:hover {
+  background-color: #F9F9F9;
+}
+
+.sidebar-list-item {
+  display: flex;
+  align-items: center;
+  padding: 14px 20px;
+  cursor: pointer;
+  color: #1E1E1E;
+  font-weight: 500;
+  font-size: 15.5px;
+  border-radius: 12px;
+  transition: background-color 0.2s;
+  margin-bottom: 2px;
+}
+
+.sidebar-list-item:hover {
+  background-color: #F9F9F9;
+}
+
+.sidebar-list-item p {
+  margin: 0;
+}
